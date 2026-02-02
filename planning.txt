@@ -1,0 +1,10 @@
+planning
+- link to admin login, maybe from login page
+- fix white bar at bottom of short pages
+- cart issues?
+- review reporting
+    can only report if posted by someone else
+    [v] each review has a "reported" bool flag
+    [v] reported reviews, on admin's POV, show a delete option
+        [v] and for normal users, are not shown
+    [v] and admin can delete them
